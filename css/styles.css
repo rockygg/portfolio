@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    background-color: green;
+}
+
+.navbar-nav .nav-link.active {
+    color: red;
+}
+
+main {
+    min-height: 70vh;
+}
+
+.card {
+    border: 3px solid #000;
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+    padding: 1rem 1rem 0 1rem;
+    background-color: blueviolet;
+}
+
+.card-body {
+    background-color: blueviolet;
+}
+
+.project-btn {
+    background-color: coral;
+    border: 3px solid white;
+    color: black;
+}
+
+.project-btn:hover {
+    background-color: aqua;
+    border: 3px solid black;
+}
+
+.skills-container {
+    background-color: aqua;
+    margin: 0 .5rem;
+    padding: 1rem;
+}
+
+.education-container {
+    background-color: blue;
+    margin: 0 .5rem;
+    padding: 1rem;
+}
+
+.experience-container {
+    background-color: lightcoral;
+    margin: 0 .5rem;
+    padding: 1rem;
+}
+
+.site-footer {
+    padding: 2rem 0;
+}
